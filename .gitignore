@@ -1,0 +1,31 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Compiled firmware / desktop binaries
+*.exe
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.out
+
+# KiCad local state & backups
+*.kicad_prl
+*-backups/
+fp-info-cache
+*.lck
+*.bak*
+
+# Secrets, Drive cache & OS files
+.env
+.env.*
+!.env.example
+.drive_cache/
+*.log
+.DS_Store
+Thumbs.db
